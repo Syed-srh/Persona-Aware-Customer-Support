@@ -1,0 +1,43 @@
+CloudSync Pro - Email Notification Settings
+============================================
+
+NOTIFICATION TYPES
+------------------
+1. Security Alerts - login from new device, password change, 2FA events
+2. Sync Notifications - sync completed, sync failed, conflict detected
+3. Sharing Notifications - file shared with you, share link accessed
+4. Team Notifications - member added/removed, role changed
+5. Billing Notifications - invoice ready, payment failed, plan expiring
+
+CONFIGURING NOTIFICATIONS
+-------------------------
+Web: Settings > Notifications
+- Toggle each notification type on/off
+- Choose delivery: Email, In-app, or Both
+- Set quiet hours (no emails between specified times)
+
+Mobile: App Settings > Notifications
+- Push notification toggles per category
+- Badge count for pending sync items
+
+EMAIL DELIVERY
+--------------
+Emails sent from: noreply@cloudsyncpro.com
+Whitelist this address to prevent spam filtering.
+
+Digest Mode: Receive daily summary instead of individual emails.
+Enable at Settings > Notifications > Email Digest.
+
+TROUBLESHOOTING MISSING EMAILS
+-------------------------------
+1. Check spam/junk folder
+2. Verify email address in Settings > Profile
+3. Confirm notification type is enabled
+4. Check quiet hours settings
+5. For corporate email: ask IT to whitelist cloudsyncpro.com domain
+6. Resend test notification: Settings > Notifications > Send Test Email
+
+FREQUENCY LIMITS
+----------------
+Maximum 50 notification emails per day per account to prevent spam.
+Security alerts are always delivered regardless of limits.

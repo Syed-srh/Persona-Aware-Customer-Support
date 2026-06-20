@@ -1,0 +1,42 @@
+CloudSync Pro - Sync Error Troubleshooting Guide
+=================================================
+
+COMMON SYNC ERRORS
+------------------
+
+SYNC-001: Connection Timeout
+  Cause: Network connectivity issues between client and sync server.
+  Fix: Check firewall rules, allow outbound HTTPS on port 443 to *.cloudsyncpro.com.
+  Verify proxy settings if behind corporate proxy.
+
+SYNC-002: File Conflict
+  Cause: Same file modified on multiple devices simultaneously.
+  Fix: CloudSync creates conflict copies named "filename (conflicted copy).ext".
+  Review conflicts in Sync Status panel and merge or delete duplicates.
+
+SYNC-003: Storage Quota Exceeded
+  Cause: Account storage limit reached.
+  Fix: Delete unused files or upgrade plan. Check usage at Settings > Storage.
+
+SYNC-004: Permission Denied
+  Cause: Insufficient folder permissions on local filesystem.
+  Fix: Ensure CloudSync agent has read/write access to synced folders.
+  On Windows, run as administrator once to set permissions.
+
+SYNC-005: Authentication Token Expired
+  Cause: OAuth token expired during long sync session.
+  Fix: Sign out and sign back in. Enable "Keep me signed in" for persistent tokens.
+
+DIAGNOSTIC STEPS
+----------------
+1. Open CloudSync Pro > Help > Sync Diagnostics
+2. Click "Run Diagnostics" to test connectivity
+3. Export diagnostic logs: Help > Export Logs
+4. Check sync queue: View > Sync Queue for pending/failed items
+5. Force resync: Right-click folder > Resync
+
+LOG LOCATIONS
+-------------
+Windows: %APPDATA%\CloudSync Pro\logs\
+macOS: ~/Library/Logs/CloudSync Pro/
+Linux: ~/.config/cloudsyncpro/logs/

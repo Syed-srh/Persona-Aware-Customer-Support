@@ -1,0 +1,30 @@
+escalation:
+  min_retrieval_score: 0.15
+  max_unsatisfied_turns: 2
+  escalate_on_no_results: true
+  escalate_on_low_confidence: true
+  escalate_on_sensitive_topics: true
+  sensitive_keywords:
+    - billing
+    - charge
+    - refund
+    - invoice
+    - legal
+    - lawsuit
+    - account closure
+    - delete my account
+    - unauthorized
+    - fraud
+    - hacked
+
+rag:
+  chunk_size: 500
+  chunk_overlap: 50
+  top_k: 4
+  embedding_model: all-MiniLM-L6-v2
+  persist_directory: ./chroma_db
+
+llm:
+  provider: openai
+  model: gpt-4o-mini
+  temperature: 0.3
